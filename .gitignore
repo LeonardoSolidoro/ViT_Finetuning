@@ -1,0 +1,12 @@
+.vscode/
+data/*
+models/
+runs/
+outputs/
+
+__pycache__/
+*/__pycache__/
+
+venv/
+*.pth
+*.pt

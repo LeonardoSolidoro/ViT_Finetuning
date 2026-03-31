@@ -1,0 +1,8 @@
+pyyaml
+torch
+torchvision
+timm
+pandas
+scikit-learn
+tensorboard
+pillow

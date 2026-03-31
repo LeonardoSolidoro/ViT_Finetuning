@@ -1,0 +1,35 @@
+experiment:
+  project: "ViT"
+  name: "vit_experiment_1"
+  notes: "Testing ViT fine tuning on custom dataset"
+
+paths:
+  image_dir: data/images/
+  csv_dir: data/train.csv
+  model_dir: models/
+
+model:
+  backbone: "vit_base_patch16_224"
+  pretrained: True
+  dropout: 0.1
+  image_size: 224
+  classes: ["pizza", "steak", "sushi"]
+
+training:
+  seed: 45
+  val_split: 0.2
+  batch_size: 32
+  num_epochs: 10
+  learning_rate: 1e-4
+  weight_decay: 1e-5
+  label_smoothing: 0.1
+
+augmentation:
+  resize_pad: null
+  horizontal_flip: null
+  vertical_flip: null
+  random_deg: null
+  color_jitter: null
+  gaussian_blur: null
+  trivial_augment_wide: True
+  normalize: True
